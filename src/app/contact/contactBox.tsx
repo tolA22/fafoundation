@@ -20,11 +20,11 @@ export default function ContactBox({ img, title, subText }: IContactBox) {
           className="0"
         />
       </section>
-      <section className="flex flex-col mt-4 lg:mt-0">
+      <section className="flex flex-col mt-4 lg:mt-0 flex-1 min-w-0">
         <section className="leading-[-2%] font-aventa text-[16px] ">
           {title}
         </section>
-        <section className="trailing-[-2%] text-[18px] font-normal font-avenir pt-1 w-[90%]">
+        <section className="trailing-[-2%] text-[18px] font-normal font-avenir pt-1 whitespace-pre-line">
           {subText}
         </section>
       </section>

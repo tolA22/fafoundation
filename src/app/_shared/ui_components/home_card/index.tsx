@@ -39,10 +39,10 @@ export default function HomeCard(props: IHomeCard) {
   return (
     <div
       className={clsx(
-        "flex flex-col   gap-4 lg:gap-9 ",
+        "flex flex-col gap-4 md:gap-6 lg:gap-9",
         {
           "!lg:flex-col": colMode,
-          "lg:flex-row": !colMode,
+          "md:flex-row": !colMode,
           "!border-[0.57px] border-[#DBDBDB] p-3 rounded-2xl": hasBorder,
         },
         className ?? ""
@@ -50,9 +50,9 @@ export default function HomeCard(props: IHomeCard) {
     >
       <section
         className={clsx("flex w-full  ", {
-          "lg:order-2": !swap,
+          "md:order-2": !swap,
           "!w-full": colMode,
-          "lg:w-1/2": !colMode,
+          "md:w-1/2": !colMode,
         })}
       >
         <section
@@ -64,7 +64,7 @@ export default function HomeCard(props: IHomeCard) {
         >
           <section
             className={clsx(
-              "w-3/4 lg:w-1/4 rounded-2xl flex lg:flex-col items-center p-2 gap-4 lg:gap-1",
+              "w-3/4 md:w-[170px] rounded-2xl flex md:flex-col items-center p-2 gap-4 md:gap-1",
               {
                 "ml-auto": !!imageTextRight,
                 "!w-3/4 !flex-row !gap-4": colMode,
@@ -79,7 +79,7 @@ export default function HomeCard(props: IHomeCard) {
               className={clsx(
                 "text-sm font-aventa !text-[#FFFFFFE5] justify-center ",
                 {
-                  "lg:text-center": !colMode,
+                  "md:text-center": !colMode,
                 }
               )}
             >
@@ -91,7 +91,7 @@ export default function HomeCard(props: IHomeCard) {
       <section
         className={clsx(
           "text-[#072222] font-normal  font-aventa flex w-full  flex-col justify-center",
-          { "lg:order-1": !!swap, "!w-full ": colMode, "lg:w-2/5": !colMode }
+          { "md:order-1": !!swap, "!w-full ": colMode, "md:w-1/2 lg:w-2/5": !colMode }
         )}
       >
         <h4 className="text-xl leading-[24.7px] font-aventa_Semibold">

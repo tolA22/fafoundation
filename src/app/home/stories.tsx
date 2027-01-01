@@ -1,4 +1,5 @@
 import HomeSection from "../_shared/ui_components/home_section";
+import ShareExperience from "../_shared/ui_components/share_experience";
 import StoryCard from "../_shared/ui_components/story_card";
 
 export default function FafStories() {
@@ -12,13 +13,13 @@ export default function FafStories() {
       <section className="flex gap-4 mt-4 overflow-auto">
         <StoryCard
           content="“I felt alone and ashamed of my struggles with depression.
-            The mental health workshop by Funmilayo Akinrinmisi Foundation opened my eyes and gave me the courage to seek help.
+            The mental health workshop by Funmilayo Akinrimisi Foundation opened my eyes and gave me the courage to seek help.
             The support and counseling I received changed my life”"
           fullName="Tunde Akindayomi"
           profession="Tech Professional"
         />
         <StoryCard
-          content="“Before Funmilayo Akinrinmisi Foundation came into our lives,
+          content="“Before Funmilayo Akinrimisi Foundation came into our lives,
           I worried every day about how to feed my children.
           Now, we have food on our table, and I have learned how to grow our own vegetables”"
           fullName="Maria Mouseni"
@@ -26,12 +27,18 @@ export default function FafStories() {
         />
         <StoryCard
           content="“I always dreamed of becoming a doctor, but I thought it was impossible.
-          The scholarship from Funmilayo Akinrinmisi Foundation changed everything.
+          The scholarship from Funmilayo Akinrimisi Foundation changed everything.
           Now I can go to school, and I have everything I need to succeed”"
           fullName="James Edene"
           profession="Student"
         />
       </section>
+      <div className="mt-10 text-center">
+        <p className="mb-4 font-aventa text-base text-[#072222]">
+          Has the foundation made a difference to you?
+        </p>
+        <ShareExperience variant="button" />
+      </div>
     </div>
   );
 }

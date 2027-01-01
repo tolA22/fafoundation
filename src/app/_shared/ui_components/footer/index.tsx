@@ -7,6 +7,7 @@ import HeaderText, { HeaderSubText } from "./text";
 import Image from "next/image";
 import { useStateContext } from "@/app/StateContext";
 import Newesletter from "./Newesletter";
+import ShareExperience from "../share_experience";
 import FounderText from "./FounderText";
 import { useRouter } from "next/navigation";
 
@@ -17,18 +18,18 @@ export default function Footer() {
 
   return (
     <footer className="bg-[#0B3434]  bg-no-repeat bg-[url('/footer_bg.png')] bg-right-bottom ">
-      <div className="bg-[url('/smallbg.png')] lg:bg-[url('/footer1.png')] bg-cover  bg-no-repeat  px-2 lg:px-40 z-10 relative bottom-8 lg:bottom-16">
+      <div className="bg-[url('/smallbg.png')] lg:bg-[url('/footer1.png')] bg-cover  bg-no-repeat px-4 md:px-10 lg:px-16 xl:px-40 z-10 relative bottom-8 lg:bottom-16">
         {!value ? (
           <div>
             <div className="pt-28 lg:pt-40">
               <HomeSection
                 title="JOIN US"
-                description="Get involved and make a difference to day"
+                description="Get involved and make a difference today"
                 center
               />
             </div>
-            <section className="flex mt-8 flex-col lg:flex-row gap-4">
-              <section className="w-full lg:w-1/2 h-full">
+            <section className="flex mt-8 flex-col md:flex-row gap-4">
+              <section className="w-full md:w-1/2 h-full">
                 <JoinCard
                   title="Partner with Us"
                   description="Collaborate with us as a partner. Whether you're an organization, business, or individual, your partnership can amplify our efforts and bring about positive change"
@@ -40,7 +41,7 @@ export default function Footer() {
                   }}
                 />
               </section>
-              <section className="w-full lg:w-1/2 h-full">
+              <section className="w-full md:w-1/2 h-full">
                 <JoinCard
                   title="Make a Donation"
                   description="Your generous donations help us fund our projects and reach more people in need.
@@ -59,7 +60,7 @@ export default function Footer() {
           <div>{founderText ? <FounderText /> : <Newesletter />}</div>
         )}
       </div>
-      <section className="mt-10 lg:mt-16  flex flex-col gap-y-2 lg:flex-row gap-x-[6rem] px-3 lg:px-40">
+      <section className="mt-10 lg:mt-16  flex flex-col gap-y-2 lg:flex-row lg:gap-x-12 xl:gap-x-[6rem] px-4 md:px-10 lg:px-16 xl:px-40">
         <section className="lg:w-2/5">
           <Image
             alt="Faf Black White logo"
@@ -69,13 +70,13 @@ export default function Footer() {
             height={100}
             className="w-[250px]"
           />
-          <h5 className="text-[#FFFFFFE5] font-aventa text-base mt-2 lg-max-w-[50%]">
-            Funmilayo Akinrinmisi Foundation is a non-profit organization
+          <h5 className="text-[#FFFFFFE5] font-aventa text-base mt-2 md:max-w-[70%] lg:max-w-none">
+            Funmilayo Akinrimisi Foundation is a non-profit organization
             dedicated to creating positive change and improving lives across
             Africa & beyond
           </h5>
         </section>
-        <section className="flex flex-col lg:flex-row lg:w-3/5">
+        <section className="flex flex-col lg:flex-row lg:w-3/5 lg:gap-x-8">
           <section>
             <section className="flex text-white font-normal  my-12 lg:mt-4">
               <div className="flex flex-col w-1/2 gap-y-3">
@@ -99,6 +100,7 @@ export default function Footer() {
                   footer={true}
                   path="/donate"
                 />
+                <ShareExperience variant="link" />
               </div>
             </section>
             <section className="text-white flex flex-col gap-y-3 lg:max-w-[70%]">
@@ -109,7 +111,7 @@ export default function Footer() {
               />
             </section>
           </section>
-          <section className="flex my-12 lg:mt-4 lg:w-1/3 lg:gap-y-2 flex-col ">
+          <section className="flex my-12 lg:mt-4 lg:shrink-0 lg:gap-y-2 flex-col">
             <HeaderText text="CONNECT WITH US" hide_mobile />
             <section className="flex justify-center lg:justify-start gap-x-2 ">
               {SOCIAL_MEDIA_PARAMS.map((param: IImageLink, index: number) => (

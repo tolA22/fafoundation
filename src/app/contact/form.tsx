@@ -9,7 +9,7 @@ import {
 } from "./contactFormField";
 
 export default function ContactForm() {
-  const { formik } = useSendMessage();
+  const { formik, status } = useSendMessage();
   return (
     <section className="mt-8 mb-24">
       <form
@@ -17,7 +17,19 @@ export default function ContactForm() {
           "border border-[#DCDCDC] rounded-3xl bg-white p-4 lg:p-7 flex-col"
         )}
         onSubmit={formik.handleSubmit}
+        noValidate
       >
+        {/* Spam trap: hidden from people, bots tend to fill it in */}
+        <input
+          type="text"
+          name="website"
+          value={formik.values.website}
+          onChange={formik.handleChange}
+          tabIndex={-1}
+          autoComplete="off"
+          aria-hidden="true"
+          className="hidden"
+        />
         <div className="grid lg:grid-cols-2 gap-x-10 lg:gap-y-5">
           <div>
             <ContactFormLabel id="Name" label="Name*" />
@@ -60,7 +72,7 @@ export default function ContactForm() {
             onchange={(value) => formik.setFieldValue("phoneNumber", value)}
             onblur={formik.handleBlur} // Pass Formik's handleBlur
             touched={!!formik.touched.phoneNumber}
-            label="Phone Number"
+            label="Phone Number*"
             errorText={formik.errors.phoneNumber}
           />
         </div>
@@ -79,10 +91,26 @@ export default function ContactForm() {
             errorText={formik.errors.Message}
           />
         </div>
+        {status.state === "success" && (
+          <p
+            role="status"
+            className="mt-4 rounded-2xl bg-[#EBF4E1] px-4 py-3 text-[#0D6032] font-aventa_Medium"
+          >
+            Thank you! Your message has been sent. We&apos;ll get back to you soon.
+          </p>
+        )}
+        {status.state === "error" && (
+          <p
+            role="alert"
+            className="mt-4 rounded-2xl bg-red-50 px-4 py-3 text-red-700 font-aventa_Medium"
+          >
+            {status.message}
+          </p>
+        )}
         <ContactSubmitButton
           type="submit"
-          text="Submit"
-          isValid={formik.isValid}
+          text={formik.isSubmitting ? "Sending..." : "Submit"}
+          isValid={formik.isValid && !formik.isSubmitting}
           dirty={formik.dirty}
         />
       </form>

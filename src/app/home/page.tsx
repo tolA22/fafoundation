@@ -23,11 +23,11 @@ export default function FafHome() {
 
   return (
     <div className="bg-[#0B3434] h-full min-h-[200px] lg:h-auto">
-      <div className='bg-[url("/hero_mobile.svg")] lg:bg-[url("/hero.svg")] bg-cover lg:bg-cover bg-no-repeat min-h-[1200px] md:min-h-[600px] lg:min-h-[810px] px-2 lg:px-24 pb-4'>
-        <section className="flex flex-col lg:flex-row">
-          <section className="pt-40 lg:pt-60 lg:max-w-[40%] ">
+      <div className='bg-[url("/hero_mobile.svg")] md:bg-[url("/hero.svg")] bg-cover bg-no-repeat md:bg-right lg:bg-center min-h-[1200px] md:min-h-[640px] lg:min-h-[810px] px-4 md:px-10 lg:px-24 pb-4'>
+        <section className="flex flex-col md:flex-row">
+          <section className="pt-40 lg:pt-60 md:max-w-[50%] lg:max-w-[40%]">
             <section>
-              <h1 className="text-[36px] leading-[44.64px] lg:text-[60px] lg:leading-[62.4px] font-sentient_italic font-medium  pb-6 text-white">
+              <h1 className="text-[36px] leading-[44.64px] md:text-[44px] md:leading-[50px] lg:text-[60px] lg:leading-[62.4px] font-sentient_italic font-medium  pb-6 text-white">
                 Creating Positive Change & Improving Lives
               </h1>
               <h3 className="text-base font-aventa font-normal text-white/80 leading-[24.64px]">
