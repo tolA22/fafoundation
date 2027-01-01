@@ -7,6 +7,7 @@ import HeaderText, { HeaderSubText } from "./text";
 import Image from "next/image";
 import { useStateContext } from "@/app/StateContext";
 import Newesletter from "./Newesletter";
+import ShareExperience from "../share_experience";
 import FounderText from "./FounderText";
 import { useRouter } from "next/navigation";
 
@@ -99,6 +100,7 @@ export default function Footer() {
                   footer={true}
                   path="/donate"
                 />
+                <ShareExperience variant="link" />
               </div>
             </section>
             <section className="text-white flex flex-col gap-y-3 lg:max-w-[70%]">

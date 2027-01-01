@@ -1,4 +1,5 @@
 import HomeSection from "../_shared/ui_components/home_section";
+import ShareExperience from "../_shared/ui_components/share_experience";
 import StoryCard from "../_shared/ui_components/story_card";
 
 export default function FafStories() {
@@ -32,6 +33,12 @@ export default function FafStories() {
           profession="Student"
         />
       </section>
+      <div className="mt-10 text-center">
+        <p className="mb-4 font-aventa text-base text-[#072222]">
+          Has the foundation made a difference to you?
+        </p>
+        <ShareExperience variant="button" />
+      </div>
     </div>
   );
 }
