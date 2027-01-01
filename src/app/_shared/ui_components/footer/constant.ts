@@ -1,24 +1,26 @@
 import { IImageLink } from "./ImageLink";
 
+// Use the full profile address, e.g. "https://www.instagram.com/your-page".
+// An empty href shows the icon as disabled.
 export const SOCIAL_MEDIA_PARAMS: IImageLink[] = [
   {
     img: "./instagram.svg",
-    href: "instagram.com",
+    href: "",
     alt: "instagram",
   },
   {
     img: "./facebook.svg",
-    href: "facebook.com",
+    href: "",
     alt: "facebook",
   },
   {
     img: "./twitter.svg",
-    href: "twitter.com",
+    href: "",
     alt: "twitter",
   },
   {
     img: "./linkedin.svg",
-    href: "linkedin.com",
+    href: "",
     alt: "linkedin",
   },
 ];

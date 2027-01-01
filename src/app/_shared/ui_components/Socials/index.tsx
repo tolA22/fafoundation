@@ -6,6 +6,14 @@ interface Data {
 }
 const index = (props: Data) => {
   const { link, imgSrc } = props;
+  if (!link) {
+    return (
+      <span aria-disabled="true" className="opacity-40 cursor-not-allowed">
+        <img src={imgSrc} alt="" />
+      </span>
+    );
+  }
+
   return (
     <a href={link}>
       {" "}
