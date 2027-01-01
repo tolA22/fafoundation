@@ -49,15 +49,16 @@ const Page = () => {
               deep-rooted belief in the power of community and compassion, Funmi
               Akinrimisi set out to address the pressing challenges faced by
               underprivileged communities, children in need, and individuals
+              facing hardship.
             </p>
             <p>
               Funmi Akinrimisi is a Board Certified Psychiatric Mental Health
               Nurse Practitioner. She completed her undergraduate degree in
               Nursing at Texas Tech University and completed her Master of
-              Science in Nursing at Walden University. Before working in the NP
-              role, Funmi has several years of experience in medical-surgical
-              /Pediatric but specifically 10 years of experience in geriatric,
-              adult, and child Psychiatry nursing.
+              Science in Nursing at Walden University. Before working as a
+              nurse practitioner, Funmi gained several years of experience in
+              medical-surgical and pediatric nursing, as well as 10 years in
+              geriatric, adult, and child psychiatric nursing.
             </p>
             <footer className="flex justify-center lg:justify-start mt-6  gap-1">
               {SOCIAL_MEDIA_PARAMS.map((param: IImageLink, index: number) => (
