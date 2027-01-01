@@ -43,14 +43,14 @@ const Page = () => {
             </div>
 
             <p className="mt-4 lg:my-3">
-              The story of Funmi Akinrimisi Foundation begins with the passion
-              and unwavering dedication of its founder, Funmi Akinrimisi. With a
+              The story of Funmi Akinrinmisi Foundation begins with the passion
+              and unwavering dedication of its founder, Funmi Akinrinmisi. With a
               deep-rooted belief in the power of community and compassion, Funmi
-              Akinrimisi set out to address the pressing challenges faced by
+              Akinrinmisi set out to address the pressing challenges faced by
               underprivileged communities, children in need, and individuals
             </p>
             <p>
-              Funmi Akinrimisi is a Board Certified Psychiatric Mental Health
+              Funmi Akinrinmisi is a Board Certified Psychiatric Mental Health
               Nurse Practitioner. She completed her undergraduate degree in
               Nursing at Texas Tech University and completed her Master of
               Science in Nursing at Walden University. Before working in the NP
@@ -111,9 +111,9 @@ const Page = () => {
           </header>
           <article className="text-center">
             <p>
-              The story of Funmi Akinrimisi Foundation is one of passion,
+              The story of Funmi Akinrinmisi Foundation is one of passion,
               purpose, and unwavering commitment to making a difference. Founded
-              by Funmi Akinrimisi , the foundation started as a small initiative
+              by Funmi Akinrinmisi , the foundation started as a small initiative
               aimed at addressing the urgent needs of underprivileged children,
               families struggling with hunger, What began as a single act of
               kindness has since grown into a global movement, touching the
@@ -122,7 +122,7 @@ const Page = () => {
             <div className="mt-6 lg:mt-10">
               <h6 className="font-aventa_bold my-1">Where We Are Today:</h6>
               <p>
-                Today, Funmilayo Akinrinmis Foundation proudly celebrates a
+                Today, Funmilayo Akinrinmisi Foundation proudly celebrates a
                 major milestone—serving over a thousand nutritious meals to
                 underprivileged communities across Nigeria. This achievement
                 reflects our commitment to eradicating hunger and ensuring no
