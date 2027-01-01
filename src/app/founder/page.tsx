@@ -30,7 +30,7 @@ const Page = () => {
         />
       </HeaderWrapper>
       <main className="bg-white bg-[url('/rubber.png')]  bg-right bg-no-repeat min-h-[120vh]">
-        <div className="py-24 lg:py-32 px-4  lg:w-[70vw] max-w-[900px] text-[#1E1E1E] mx-auto grid lg:grid-cols-2 gap-8 font-aventa text-[17px]lg:text-[20px]">
+        <div className="py-24 lg:py-32 px-4  lg:w-[70vw] max-w-[900px] text-[#1E1E1E] mx-auto grid lg:grid-cols-2 gap-8 font-aventa text-[17px] lg:text-[20px]">
           <article className="text-center lg:text-left">
             <p className="font-aventa   text-[14px] lg:text-[18px]">
               THE FOUNDER

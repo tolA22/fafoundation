@@ -3,7 +3,7 @@ import Profile from "./Profile";
 
 export default function MeetTheTeam() {
   return (
-    <section className="px-2 lg:px-0 lg:w-[80%] lg:mx-auto justify-center pt-[4rem] lg:pt-[8rem] pb-[4rem] lg:pb-[8rem]">
+    <section className="px-4 md:px-10 lg:px-0 lg:w-[80%] lg:mx-auto justify-center pt-[4rem] lg:pt-[8rem] pb-[4rem] lg:pb-[8rem]">
       <HomeSection
         title="MEET THE TEAM"
         description="A collective of passionate individuals"

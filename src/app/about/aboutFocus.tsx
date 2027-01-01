@@ -22,7 +22,7 @@ export default function AboutFocus() {
         </video>
       </div>
       <section className='bg-[url("/focus_mobile.svg")] lg:bg-[url("/focus.svg")] bg-cover lg:bg-cover bg-no-repeat min-h-[1000px]  pt-[12em] lg:pt-[18em]  mt-[-4em] z-50 pb-[8em]'>
-        <section className="px-2 lg:px-0 lg:w-[80%] text-center lg:mx-auto font-normal text-[20px] lg:text-[30px] leading-[28.6px] lg:leading-[42.9px] trailing-[-2%]">
+        <section className="px-4 md:px-10 lg:px-0 lg:w-[80%] text-center lg:mx-auto font-normal text-[20px] lg:text-[30px] leading-[28.6px] lg:leading-[42.9px] trailing-[-2%]">
           <span className="font-aventa_bold">
             Funmilayo Akinrinmisi Foundation
           </span>
@@ -32,7 +32,7 @@ export default function AboutFocus() {
             and improving lives across Africa & beyond
           </span>
         </section>
-        <section className="flex flex-col gap-4 lg:gap-6 mt-[4rem] px-2 lg:px-0 lg:flex-row lg:w-[80%] lg:mx-auto justify-center">
+        <section className="flex flex-col gap-4 lg:gap-6 mt-[4rem] px-4 md:px-10 lg:px-0 lg:flex-row lg:w-[80%] lg:mx-auto justify-center">
           <section className="w-[1/2]">
             <Goals
               title="Our Mission"
@@ -52,7 +52,7 @@ export default function AboutFocus() {
             />
           </section>
         </section>
-        <section className="mt-[4rem] px-2 lg:px-0 lg:w-[90%] lg:ml-[10%] flex flex-col grow">
+        <section className="mt-[4rem] px-4 md:px-10 lg:px-0 lg:w-[90%] lg:ml-[10%] flex flex-col grow">
           <HomeSection
             title="OUR FOCUS"
             description="We believe in empowering & uplifting local communities"

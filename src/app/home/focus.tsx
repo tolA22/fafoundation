@@ -4,7 +4,7 @@ import FafStories from "./stories";
 
 export default function FafFocus() {
   return (
-    <div className='bg-[url("/focus_mobile.svg")] lg:bg-[url("/focus.svg")] bg-cover lg:bg-cover bg-no-repeat min-h-[1000px] px-2 lg:px-40 pt-[6em] lg:pt-[14em] pb-4 mt-[-9em] z-50 pb-[4em]'>
+    <div className='bg-[url("/focus_mobile.svg")] lg:bg-[url("/focus.svg")] bg-cover lg:bg-cover bg-no-repeat min-h-[1000px] px-4 md:px-10 lg:px-16 xl:px-40 pt-[6em] lg:pt-[14em] pb-4 mt-[-9em] z-50 pb-[4em]'>
       <HomeSection
         title="OUR FOCUS"
         description="We believe in empowering & uplifting local communities"
