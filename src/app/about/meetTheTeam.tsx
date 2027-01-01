@@ -12,7 +12,7 @@ export default function MeetTheTeam() {
       <section className="flex flex-col lg:flex-row items-center gap-4 lg:gap-6 justify-center pt-[4rem]">
         <Profile
           founder={true}
-          name="Funmilayo Akinrinmisi"
+          name="Funmilayo Akinrimisi"
           image="/p1.svg"
           text="Founder"
         />

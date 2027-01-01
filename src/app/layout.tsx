@@ -9,7 +9,7 @@ import { StateProvider } from "./StateContext";
 const inter = Inter({ subsets: ["latin"] });
 
 export const metadata: Metadata = {
-  title: "Funmilayo Akinrinmisi Foundation",
+  title: "Funmilayo Akinrimisi Foundation",
   description: "",
 };
 

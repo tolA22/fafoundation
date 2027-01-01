@@ -70,7 +70,7 @@ export default function Footer() {
             className="w-[250px]"
           />
           <h5 className="text-[#FFFFFFE5] font-aventa text-base mt-2 md:max-w-[70%] lg:max-w-none">
-            Funmilayo Akinrinmisi Foundation is a non-profit organization
+            Funmilayo Akinrimisi Foundation is a non-profit organization
             dedicated to creating positive change and improving lives across
             Africa & beyond
           </h5>
@@ -127,7 +127,7 @@ export default function Footer() {
 
       <section className="text-center pb-12 lg:pt-32">
         <h3 className="font-aventa trailing-tight text-base font-normal text-[#FFFFFF99]">
-          Copyright © Funmilayo Akinrinmisi Foundation
+          Copyright © Funmilayo Akinrimisi Foundation
         </h3>
       </section>
     </footer>

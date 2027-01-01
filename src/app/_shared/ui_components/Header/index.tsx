@@ -104,7 +104,7 @@ export default function Header() {
             <Socials link="" imgSrc="/three.svg" />
           </div>
           <p className="mt-7 text-center lg:hidden">
-            Copyright © Funmilayo Akinrinmisi Foundation
+            Copyright © Funmilayo Akinrimisi Foundation
           </p>
         </nav>
 

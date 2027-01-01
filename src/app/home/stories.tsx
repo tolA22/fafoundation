@@ -12,13 +12,13 @@ export default function FafStories() {
       <section className="flex gap-4 mt-4 overflow-auto">
         <StoryCard
           content="“I felt alone and ashamed of my struggles with depression.
-            The mental health workshop by Funmilayo Akinrinmisi Foundation opened my eyes and gave me the courage to seek help.
+            The mental health workshop by Funmilayo Akinrimisi Foundation opened my eyes and gave me the courage to seek help.
             The support and counseling I received changed my life”"
           fullName="Tunde Akindayomi"
           profession="Tech Professional"
         />
         <StoryCard
-          content="“Before Funmilayo Akinrinmisi Foundation came into our lives,
+          content="“Before Funmilayo Akinrimisi Foundation came into our lives,
           I worried every day about how to feed my children.
           Now, we have food on our table, and I have learned how to grow our own vegetables”"
           fullName="Maria Mouseni"
@@ -26,7 +26,7 @@ export default function FafStories() {
         />
         <StoryCard
           content="“I always dreamed of becoming a doctor, but I thought it was impossible.
-          The scholarship from Funmilayo Akinrinmisi Foundation changed everything.
+          The scholarship from Funmilayo Akinrimisi Foundation changed everything.
           Now I can go to school, and I have everything I need to succeed”"
           fullName="James Edene"
           profession="Student"

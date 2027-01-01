@@ -15,7 +15,7 @@ const FafDonate = () => {
       <p className="bg-[#EAE5D3] font-sentient_italic p-8 w-[90%] lg:w-[80%] mx-auto max-w-[1183px] relative bottom-20 lg:bottom-40  rounded-3xl text-center font-semiBold text-[22px] lg:text-[30px] ">
         Every day, millions of people face challenges that no one should have to
         endure—hunger, lack of education, poor healthcare, and more. At
-        Funmilayo Akinrinmisi Foundation, we believe in a world where everyone
+        Funmilayo Akinrimisi Foundation, we believe in a world where everyone
         has a fair chance at a better life, and we know that change starts with
         you.
       </p>
@@ -35,7 +35,7 @@ const FafDonate = () => {
             <AccountDetails label="Bank Name" content="Access Bank PLC" />
             <AccountDetails
               label="Account Name"
-              content="Funmilayo Akinrinmisi Foundation"
+              content="Funmilayo Akinrimisi Foundation"
             />{" "}
             <AccountDetails label="Account Number" content="2007462856" />
           </aside>

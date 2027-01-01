@@ -1,6 +1,8 @@
 import HomeCard from "../_shared/ui_components/home_card";
 import HomeSection from "../_shared/ui_components/home_section";
 import Goals from "./Goals";
+import History from "./history";
+import { MISSION_TEXT } from "./constant";
 import MeetTheTeam from "./meetTheTeam";
 
 export default function AboutFocus() {
@@ -24,7 +26,7 @@ export default function AboutFocus() {
       <section className='bg-[url("/focus_mobile.svg")] lg:bg-[url("/focus.svg")] bg-cover lg:bg-cover bg-no-repeat min-h-[1000px]  pt-[12em] lg:pt-[18em]  mt-[-4em] z-50 pb-[8em]'>
         <section className="px-4 md:px-10 lg:px-0 lg:w-[80%] text-center lg:mx-auto font-normal text-[20px] lg:text-[30px] leading-[28.6px] lg:leading-[42.9px] trailing-[-2%]">
           <span className="font-aventa_bold">
-            Funmilayo Akinrinmisi Foundation
+            Funmilayo Akinrimisi Foundation
           </span>
           <span className="font-aventa">
             {" "}
@@ -37,7 +39,7 @@ export default function AboutFocus() {
             <Goals
               title="Our Mission"
               color="#76AC3C"
-              text="Our mission is to empower and uplift communities by addressing fundamental needs and promoting holistic well-being"
+              text={MISSION_TEXT}
               imgMd="/mision.svg"
               imgSm="/mobile_mission.png"
             />
@@ -52,6 +54,7 @@ export default function AboutFocus() {
             />
           </section>
         </section>
+        <History />
         <section className="mt-[4rem] px-4 md:px-10 lg:px-0 lg:w-[90%] lg:ml-[10%] flex flex-col grow">
           <HomeSection
             title="OUR FOCUS"
